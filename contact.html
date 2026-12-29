@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact &amp; Reservations — Solenne Wood-Fired Kitchen</title>
+  <meta name="description" content="Reserve a table at Solenne, check opening hours, find our Indiranagar location, or send an inquiry for private dining.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand" aria-label="Solenne Home">
+        <span class="brand__name">Solenne</span>
+        <span class="brand__tag">Wood-Fired Kitchen</span>
+      </a>
+
+      <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Toggle navigation menu">
+      <label for="nav-toggle" class="nav-toggle-label" aria-hidden="true">
+        <span></span>
+        <span></span>
+        <span></span>
+      </label>
+
+      <nav class="site-nav" aria-label="Primary navigation">
+        <ul class="nav-list">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="menu.html" class="nav-link">Menu</a></li>
+          <li><a href="gallery.html" class="nav-link">Gallery</a></li>
+          <li><a href="about.html" class="nav-link">About</a></li>
+          <li><a href="contact.html" class="nav-link" aria-current="page">Contact</a></li>
+        </ul>
+        <a href="contact.html#reserve" class="btn btn--primary btn--sm">Reserve a Table</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Page Hero -->
+    <section class="page-hero">
+      <div class="container">
+        <div class="page-hero__inner page-hero__inner--center">
+          <div class="breadcrumb"><a href="index.html">Home</a> <span>/</span> <span>Contact</span></div>
+          <h1>Visit &amp; <em class="italic-accent">Reserve</em></h1>
+          <p>We would love to save you a table by the fire. Reach out for dinner bookings, private gatherings, or questions about the menu.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Main Contact & Reservation Grid -->
+    <section id="reserve" class="section">
+      <div class="container">
+        <div class="contact-layout">
+          <!-- Reservation Form -->
+          <div class="form-card">
+            <span class="eyebrow">Table Request</span>
+            <h2>Reserve Your Evening</h2>
+            <p class="form-card__sub">Share your preferred date and party size below. For same-day reservations after 4:00 PM, please call us directly.</p>
+
+            <!-- Pure CSS :target confirmation message -->
+            <div id="submitted" class="confirmation-banner" role="status">
+              <strong>Request Received (Demo)</strong>
+              Thank you! Your table inquiry looks great. Since this is a static HTML &amp; CSS demo website, no email was actually sent—connect this form to a backend or service like Formspree to receive live bookings.
+            </div>
+
+            <form action="contact.html#submitted" method="get">
+              <div class="form-grid">
+                <div class="field">
+                  <label for="guest-name">Full Name</label>
+                  <input type="text" id="guest-name" name="name" placeholder="e.g. Meera Krishnan" required>
+                </div>
+
+                <div class="field">
+                  <label for="guest-email">Email Address</label>
+                  <input type="email" id="guest-email" name="email" placeholder="meera@example.com" required>
+                </div>
+
+                <div class="field">
+                  <label for="guest-phone">Phone Number</label>
+                  <input type="tel" id="guest-phone" name="phone" placeholder="+91 98450 00000" required>
+                </div>
+
+                <div class="field">
+                  <label for="guest-party">Party Size</label>
+                  <select id="guest-party" name="party" required>
+                    <option value="">Select guests</option>
+                    <option value="1">1 Guest (Bar Counter)</option>
+                    <option value="2" selected>2 Guests</option>
+                    <option value="3">3 Guests</option>
+                    <option value="4">4 Guests</option>
+                    <option value="5">5 Guests</option>
+                    <option value="6">6 Guests</option>
+                    <option value="private">7+ Guests (Private Dining)</option>
+                  </select>
+                </div>
+
+                <div class="field">
+                  <label for="guest-date">Preferred Date</label>
+                  <input type="date" id="guest-date" name="date" required>
+                </div>
+
+                <div class="field">
+                  <label for="guest-time">Preferred Seating</label>
+                  <select id="guest-time" name="time" required>
+                    <option value="12:30">12:30 PM (Sat &ndash; Sun Lunch)</option>
+                    <option value="13:30">1:30 PM (Sat &ndash; Sun Lunch)</option>
+                    <option value="18:30">6:30 PM (Dinner)</option>
+                    <option value="19:30" selected>7:30 PM (Dinner)</option>
+                    <option value="20:30">8:30 PM (Dinner)</option>
+                    <option value="21:30">9:30 PM (Dinner)</option>
+                  </select>
+                </div>
+
+                <div class="field field--full">
+                  <label for="guest-notes">Occasion or Dietary Notes</label>
+                  <textarea id="guest-notes" name="notes" placeholder="Allergies, vegetarian tasting menu, anniversary candle, seating preference..."></textarea>
+                </div>
+
+                <div class="field field--full" style="margin-top: 0.35rem;">
+                  <button type="submit" class="btn btn--primary" style="width: 100%; padding: 1rem;">Request Reservation</button>
+                </div>
+              </div>
+              <p class="form-note">Static HTML/CSS demo form &mdash; submitting displays an inline confirmation notice without leaving this page.</p>
+            </form>
+          </div>
+
+          <!-- Contact Details & Hours -->
+          <div class="info-stack">
+            <div class="info-card info-card--dark">
+              <h3>Reach Us</h3>
+              <dl class="contact-detail">
+                <div>
+                  <dt>Address</dt>
+                  <dd>148 Magnolia Terrace, 12th Main Road<br>HAL 2nd Stage, Indiranagar<br>Bengaluru, Karnataka 560038</dd>
+                </div>
+                <div>
+                  <dt>Reservations Desk</dt>
+                  <dd><a href="tel:+918041238900">+91 80 4123 8900</a><br><span style="font-size:0.82rem; opacity:0.7;">Answered Tue &ndash; Sun, 11:00 AM &ndash; 10:00 PM</span></dd>
+                </div>
+                <div>
+                  <dt>Email</dt>
+                  <dd><a href="mailto:hello@solennekitchen.com">hello@solennekitchen.com</a><br><a href="mailto:events@solennekitchen.com">events@solennekitchen.com</a> (Private Dining)</dd>
+                </div>
+              </dl>
+            </div>
+
+            <div class="info-card">
+              <h3>Opening Hours</h3>
+              <table class="hours-table">
+                <tbody>
+                  <tr>
+                    <td>Monday</td>
+                    <td>Closed</td>
+                  </tr>
+                  <tr>
+                    <td>Tuesday &ndash; Friday</td>
+                    <td>6:00 PM &ndash; 11:00 PM</td>
+                  </tr>
+                  <tr>
+                    <td>Saturday (Lunch)</td>
+                    <td>12:00 PM &ndash; 3:30 PM</td>
+                  </tr>
+                  <tr>
+                    <td>Saturday (Dinner)</td>
+                    <td>6:00 PM &ndash; 11:30 PM</td>
+                  </tr>
+                  <tr>
+                    <td>Sunday (Lunch)</td>
+                    <td>12:00 PM &ndash; 3:30 PM</td>
+                  </tr>
+                  <tr>
+                    <td>Sunday (Dinner)</td>
+                    <td>6:00 PM &ndash; 10:30 PM</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Offline-Friendly Stylized Map Card -->
+    <section class="section--compact">
+      <div class="container">
+        <div class="map-card">
+          <div class="map-card__visual" aria-label="Stylized neighborhood map showing Solenne on 12th Main Road, Indiranagar">
+            <svg viewBox="0 0 640 320" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Map of 12th Main Indiranagar with Solenne pin">
+              <!-- Base land -->
+              <rect width="640" height="320" fill="#ECE4D5"/>
+              <!-- Subtle park patch -->
+              <rect x="430" y="185" width="160" height="105" rx="14" fill="#D5DEC9"/>
+              <text x="510" y="242" text-anchor="middle" fill="#5A6B54" font-family="Plus Jakarta Sans, sans-serif" font-size="11" letter-spacing="1.5" font-weight="600">MAGNOLIA PARK</text>
+              <!-- Roads -->
+              <path d="M0 95 L640 95" stroke="#FAF7F2" stroke-width="18"/>
+              <path d="M0 205 L640 205" stroke="#FAF7F2" stroke-width="11"/>
+              <path d="M180 0 L180 320" stroke="#FAF7F2" stroke-width="10"/>
+              <path d="M355 0 L355 320" stroke="#FAF7F2" stroke-width="18"/>
+              <path d="M515 0 L515 185" stroke="#FAF7F2" stroke-width="10"/>
+              <!-- Road outlines -->
+              <path d="M0 95 L640 95" stroke="#D9CEBC" stroke-width="1" stroke-dasharray="6 6" fill="none"/>
+              <path d="M355 0 L355 320" stroke="#D9CEBC" stroke-width="1" stroke-dasharray="6 6" fill="none"/>
+              <!-- Labels -->
+              <text x="86" y="99" fill="#6F685B" font-family="Plus Jakarta Sans, sans-serif" font-size="11" font-weight="600" letter-spacing="1.4">100 FEET ROAD</text>
+              <text x="355" y="42" text-anchor="middle" fill="#6F685B" font-family="Plus Jakarta Sans, sans-serif" font-size="10" font-weight="600" letter-spacing="1.4" transform="rotate(-90 355 42)">12TH MAIN</text>
+              <text x="115" y="209" fill="#8A8273" font-family="Plus Jakarta Sans, sans-serif" font-size="10" letter-spacing="1.2">4TH CROSS</text>
+              <!-- Metro marker -->
+              <circle cx="180" cy="95" r="7" fill="#191C17"/>
+              <text x="180" y="75" text-anchor="middle" fill="#191C17" font-family="Plus Jakarta Sans, sans-serif" font-size="10" font-weight="600">Indiranagar Metro (6 min walk)</text>
+              <!-- Pin pulse -->
+              <circle cx="355" cy="160" r="34" fill="#B55336" opacity="0.14"/>
+              <circle cx="355" cy="160" r="20" fill="#B55336" opacity="0.24"/>
+              <!-- Pin marker -->
+              <path d="M355 128 C343 128 334 137 334 149 C334 164 355 182 355 182 C355 182 376 164 376 149 C376 137 367 128 355 128 Z" fill="#B55336"/>
+              <circle cx="355" cy="149" r="7" fill="#FAF7F2"/>
+              <!-- Brand badge -->
+              <rect x="386" y="135" width="134" height="36" rx="6" fill="#191C17"/>
+              <text x="453" y="157" text-anchor="middle" fill="#FAF7F2" font-family="Cormorant Garamond, Georgia, serif" font-size="16" font-weight="600" letter-spacing="2">SOLENNE</text>
+            </svg>
+          </div>
+          <div class="map-card__details">
+            <span class="eyebrow">Getting Here</span>
+            <h3>Finding Magnolia Terrace</h3>
+            <p>We sit tucked beneath a canopy of rain trees on 12th Main Road, just a six-minute stroll from Indiranagar Metro Station.</p>
+            <p><strong>Valet &amp; Parking:</strong> Complimentary valet parking is available every evening directly outside the courtyard gate.</p>
+            <a href="https://maps.google.com/?q=12th+Main+Road+Indiranagar+Bengaluru" target="_blank" rel="noopener noreferrer" class="text-link" style="margin-top: 0.5rem; align-self: flex-start;">Open in Google Maps &rarr;</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pure HTML FAQ Accordion -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header section-header--center">
+          <span class="eyebrow eyebrow--center">Before You Arrive</span>
+          <h2>Frequently Asked Questions</h2>
+        </div>
+
+        <div class="faq-list">
+          <details class="faq-item" open>
+            <summary>Do you accept walk-ins?</summary>
+            <p>Yes! We keep twelve seats at our travertine bar and two small corner tables open nightly for walk-in guests on a first-come, first-served basis.</p>
+          </details>
+
+          <details class="faq-item">
+            <summary>Can you accommodate vegetarian, vegan, or gluten-free diets?</summary>
+            <p>Absolutely. More than half of our menu is vegetarian or naturally gluten-free, and our chef happily adapts the tasting menu with 24 hours' notice.</p>
+          </details>
+
+          <details class="faq-item">
+            <summary>Is there a dress code?</summary>
+            <p>Smart casual works wonderfully—come comfortable, whether dressed for an anniversary dinner or stopping in straight from the neighborhood.</p>
+          </details>
+
+          <details class="faq-item">
+            <summary>How do I book private dining for a larger group?</summary>
+            <p>For parties of 7 to 18 guests, choose &ldquo;7+ Guests (Private Dining)&rdquo; in the reservation form above or write to events@solennekitchen.com for sample family-style menus.</p>
+          </details>
+
+          <details class="faq-item">
+            <summary>What is your corkage policy?</summary>
+            <p>You are welcome to bring up to two special-occasion bottles not featured on our list for a corkage fee of &#8377;1,200 per bottle.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand__name">Solenne</div>
+          <p class="footer-brand__desc">
+            A wood-fired Mediterranean kitchen and wine bar shaped by seasonal produce, slow fermentation, and genuine hospitality.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Explore</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="menu.html">Menu</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Hours</h4>
+          <ul>
+            <li>Tue &ndash; Fri: 6:00 PM &ndash; 11:00 PM</li>
+            <li>Sat &ndash; Sun: 12:00 PM &ndash; 3:30 PM</li>
+            <li>Sat &ndash; Sun: 6:00 PM &ndash; 11:30 PM</li>
+            <li>Monday: Closed for resting dough</li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Visit Us</h4>
+          <ul>
+            <li>148 Magnolia Terrace, 12th Main</li>
+            <li>Indiranagar, Bengaluru 560038</li>
+            <li><a href="tel:+918041238900">+91 80 4123 8900</a></li>
+            <li><a href="mailto:hello@solennekitchen.com">hello@solennekitchen.com</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; 2026 Solenne Kitchen &amp; Wine Bar. All rights reserved.</span>
+        <span>Built with pure HTML &amp; CSS &middot; <a href="contact.html#reserve">Reservations</a></span>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

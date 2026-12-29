@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gallery — Solenne Wood-Fired Kitchen</title>
+  <meta name="description" content="Explore photographs of Solenne's dining room, wood-fired oven, handmade pasta, coastal mains, desserts, and craft cocktails.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand" aria-label="Solenne Home">
+        <span class="brand__name">Solenne</span>
+        <span class="brand__tag">Wood-Fired Kitchen</span>
+      </a>
+
+      <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Toggle navigation menu">
+      <label for="nav-toggle" class="nav-toggle-label" aria-hidden="true">
+        <span></span>
+        <span></span>
+        <span></span>
+      </label>
+
+      <nav class="site-nav" aria-label="Primary navigation">
+        <ul class="nav-list">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="menu.html" class="nav-link">Menu</a></li>
+          <li><a href="gallery.html" class="nav-link" aria-current="page">Gallery</a></li>
+          <li><a href="about.html" class="nav-link">About</a></li>
+          <li><a href="contact.html" class="nav-link">Contact</a></li>
+        </ul>
+        <a href="contact.html#reserve" class="btn btn--primary btn--sm">Reserve a Table</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="page-hero">
+      <div class="container">
+        <div class="page-hero__inner page-hero__inner--center">
+          <div class="breadcrumb"><a href="index.html">Home</a> <span>/</span> <span>Gallery</span></div>
+          <h1>A Glimpse <em class="italic-accent">Inside</em></h1>
+          <p>Evenings lit by hearth fire and brass candles, handmade plates straight from the pass, and pours from the travertine bar. Click any photograph to enlarge.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <!-- Pure CSS Radio-Button Category Filter -->
+        <div class="gallery-filter">
+          <input type="radio" name="gallery-cat" id="filter-all" class="filter-radio" checked>
+          <input type="radio" name="gallery-cat" id="filter-plates" class="filter-radio">
+          <input type="radio" name="gallery-cat" id="filter-atmosphere" class="filter-radio">
+          <input type="radio" name="gallery-cat" id="filter-kitchen" class="filter-radio">
+
+          <div class="filter-bar" role="group" aria-label="Filter gallery photos">
+            <label for="filter-all" class="filter-btn">All Moments</label>
+            <label for="filter-plates" class="filter-btn">Plates</label>
+            <label for="filter-atmosphere" class="filter-btn">Atmosphere</label>
+            <label for="filter-kitchen" class="filter-btn">Bar &amp; Kitchen</label>
+          </div>
+
+          <div class="gallery-grid">
+            <a href="#img-hero" class="gallery-item gallery-item--wide" data-category="atmosphere">
+              <img src="images/hero-dining.jpg" alt="Evening candlelit spread at Solenne with bread, pasta, figs, and red wine" loading="lazy">
+              <div class="gallery-item__caption">
+                <span>Atmosphere</span>
+                <h3>Candlelit Evening Table</h3>
+              </div>
+            </a>
+
+            <a href="#img-flatbread" class="gallery-item" data-category="plates">
+              <img src="images/dish-flatbread.jpg" alt="Blistered sourdough flatbread topped with burrata and cherry tomatoes" loading="lazy">
+              <div class="gallery-item__caption">
+                <span>Plates</span>
+                <h3>Burrata &amp; Heirloom Flatbread</h3>
+              </div>
+            </a>
+
+            <a href="#img-dessert" class="gallery-item" data-category="plates">
+              <img src="images/dish-dessert.jpg" alt="Roasted fig and honey mascarpone tart with crushed pistachios" loading="lazy">
+              <div class="gallery-item__caption">
+                <span>Plates</span>
+                <h3>Roasted Fig &amp; Honey Tart</h3>
+              </div>
+            </a>
+
+            <a href="#img-drinks" class="gallery-item" data-category="kitchen">
+              <img src="images/drinks-aperitif.jpg" alt="Blood orange negroni and citrus spritz on honed travertine bar" loading="lazy">
+              <div class="gallery-item__caption">
+                <span>Bar &amp; Kitchen</span>
+                <h3>Aperitivo at the Travertine Bar</h3>
+              </div>
+            </a>
+
+            <a href="#img-interior" class="gallery-item" data-category="atmosphere">
+              <img src="images/interior-dining.jpg" alt="Main dining room showing brick wood-fired oven and fluted oak tables" loading="lazy">
+              <div class="gallery-item__caption">
+                <span>Atmosphere</span>
+                <h3>The Brick Hearth &amp; Dining Room</h3>
+              </div>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pure CSS :target Lightboxes -->
+    <div id="img-hero" class="lightbox" role="dialog" aria-modal="true" aria-label="Candlelit Evening Table">
+      <a href="#main-content" class="lightbox__close" aria-label="Close enlarged photo">&times;</a>
+      <figure class="lightbox__figure">
+        <img src="images/hero-dining.jpg" alt="Evening candlelit spread at Solenne with bread, pasta, figs, and red wine">
+        <figcaption class="lightbox__caption">
+          <strong>Candlelit Evening Table</strong>
+          <span>Sourdough, handmade pasta, fresh figs, and natural wine as evening settles over Indiranagar.</span>
+        </figcaption>
+      </figure>
+    </div>
+
+    <div id="img-flatbread" class="lightbox" role="dialog" aria-modal="true" aria-label="Burrata and Heirloom Flatbread">
+      <a href="#main-content" class="lightbox__close" aria-label="Close enlarged photo">&times;</a>
+      <figure class="lightbox__figure">
+        <img src="images/dish-flatbread.jpg" alt="Blistered sourdough flatbread topped with burrata and cherry tomatoes">
+        <figcaption class="lightbox__caption">
+          <strong>Burrata &amp; Heirloom Flatbread</strong>
+          <span>72-hour fermented crust blistered at 450&deg;C and dressed with chili honey.</span>
+        </figcaption>
+      </figure>
+    </div>
+
+    <div id="img-dessert" class="lightbox" role="dialog" aria-modal="true" aria-label="Roasted Fig and Honey Tart">
+      <a href="#main-content" class="lightbox__close" aria-label="Close enlarged photo">&times;</a>
+      <figure class="lightbox__figure">
+        <img src="images/dish-dessert.jpg" alt="Roasted fig and honey mascarpone tart with crushed pistachios">
+        <figcaption class="lightbox__caption">
+          <strong>Roasted Fig &amp; Honey Tart</strong>
+          <span>Whipped mascarpone, olive oil pastry, caramelized figs, and Sicilian pistachios.</span>
+        </figcaption>
+      </figure>
+    </div>
+
+    <div id="img-drinks" class="lightbox" role="dialog" aria-modal="true" aria-label="Aperitivo at the Travertine Bar">
+      <a href="#main-content" class="lightbox__close" aria-label="Close enlarged photo">&times;</a>
+      <figure class="lightbox__figure">
+        <img src="images/drinks-aperitif.jpg" alt="Blood orange negroni and citrus spritz on honed travertine bar">
+        <figcaption class="lightbox__caption">
+          <strong>Aperitivo at the Travertine Bar</strong>
+          <span>House-infused blood orange negroni and golden bergamot citrus spritz.</span>
+        </figcaption>
+      </figure>
+    </div>
+
+    <div id="img-interior" class="lightbox" role="dialog" aria-modal="true" aria-label="The Brick Hearth and Dining Room">
+      <a href="#main-content" class="lightbox__close" aria-label="Close enlarged photo">&times;</a>
+      <figure class="lightbox__figure">
+        <img src="images/interior-dining.jpg" alt="Main dining room showing brick wood-fired oven and fluted oak tables">
+        <figcaption class="lightbox__caption">
+          <strong>The Brick Hearth &amp; Dining Room</strong>
+          <span>Warm lime plaster walls, olive banquettes, and the glowing heart of the kitchen.</span>
+        </figcaption>
+      </figure>
+    </div>
+
+    <!-- CTA Band -->
+    <section class="section--compact" style="padding-bottom: 5rem;">
+      <div class="container">
+        <div class="cta-band">
+          <div class="cta-band__text">
+            <span class="eyebrow eyebrow--brass">Experience It Live</span>
+            <h2>Better in warm candlelight.</h2>
+            <p>Reserve a counter seat by the oven or a quiet corner booth for your next celebration.</p>
+          </div>
+          <div class="btn-group">
+            <a href="contact.html#reserve" class="btn btn--primary">Reserve a Table</a>
+            <a href="menu.html" class="btn btn--outline-light">View Menu</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand__name">Solenne</div>
+          <p class="footer-brand__desc">
+            A wood-fired Mediterranean kitchen and wine bar shaped by seasonal produce, slow fermentation, and genuine hospitality.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Explore</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="menu.html">Menu</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Hours</h4>
+          <ul>
+            <li>Tue &ndash; Fri: 6:00 PM &ndash; 11:00 PM</li>
+            <li>Sat &ndash; Sun: 12:00 PM &ndash; 3:30 PM</li>
+            <li>Sat &ndash; Sun: 6:00 PM &ndash; 11:30 PM</li>
+            <li>Monday: Closed for resting dough</li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Visit Us</h4>
+          <ul>
+            <li>148 Magnolia Terrace, 12th Main</li>
+            <li>Indiranagar, Bengaluru 560038</li>
+            <li><a href="tel:+918041238900">+91 80 4123 8900</a></li>
+            <li><a href="mailto:hello@solennekitchen.com">hello@solennekitchen.com</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; 2026 Solenne Kitchen &amp; Wine Bar. All rights reserved.</span>
+        <span>Built with pure HTML &amp; CSS &middot; <a href="contact.html#reserve">Reservations</a></span>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
